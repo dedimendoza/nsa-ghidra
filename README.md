@@ -123,3 +123,4 @@ The default max memory in the launch properties is often too low, so raise the J
 Ghidra is a trademark of the National Security Agency and is distributed under the Apache 2.0 license by the Ghidra project. Windows is a trademark of Microsoft Corporation. This page is an informational download reference.
 
 <!-- m:457a077b2e -->
+
